@@ -28,6 +28,5 @@ VS Code · PyCharm · Jupyter · Ollama
 
 ## 🌱 现在
 
-- 备战专升本（计算机基础 / 英语 / 高数）
 - 持续给开源项目修 bug，目标是让更多 PR 被合并
 - 打磨 GroupSentry，开源发布准备中
