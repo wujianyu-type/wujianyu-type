@@ -1,4 +1,4 @@
-# 你好，我是无间雨 👋
+ # 你好，我是无间雨 👋
 
 计算机专业的学生，主攻 AI 应用与软件开发，兼顾网络安全（CTF）。
 靠项目学东西：写工具、修开源、把想法做成能用的成品。
@@ -19,7 +19,7 @@
 | [alumni-book-v10](https://github.com/jiangquiyue-byte/alumni-book-v10) | 电子同学录：学生信息管理、页面模板与动画（9 ★） |
 | [campusone](https://github.com/jiangquiyue-byte/campusone) | 校圈 CampusOne：校园组局与圈子审批 |
 | [ai-advisor-system](https://github.com/jiangquiyue-byte/ai-advisor-system) | AI 高考志愿顾问（陕西定制） |
-| [jiangquiyue-byte.github.io](https://github.com/jiangquiyue-byte/jiangquiyue-byte.github.io) | 个人网站 |
+| [wujianyu-type.github.io](https://github.com/wujianyu-type/wujianyu-type.github.io) | 个人网站 |
 
 ## 🧰 技术栈
 
