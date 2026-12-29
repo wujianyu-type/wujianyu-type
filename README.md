@@ -1,6 +1,4 @@
- # 你好，我是无间雨 👋
-
-计算机专业的学生，主攻 AI 应用与软件开发，兼顾网络安全（CTF）。
+主攻 AI 应用与软件开发，兼顾网络安全（CTF）。
 靠项目学东西：写工具、修开源、把想法做成能用的成品。
 
 **Hi, I'm Wujian Yu** — a CS student building AI apps and contributing to open source.
