@@ -118,11 +118,22 @@ def calendar_svg(calendar, dark):
     cells, tiles, months = {}, [], []
     total = calendar["totalContributions"]
     last_month = -4
+    first_slot = None
     for x, week in enumerate(weeks):
         for day in week["contributionDays"]:
             y = day["weekday"]
             cx, cy = position(x, y)
             stamp = date.fromisoformat(day["date"])
+            # A missing week with no contributions leaves the total unchanged.
+            # Match each displayed grid slot to its actual calendar date.
+            slot = x * 7 + y
+            if first_slot is None:
+                first_slot = slot
+                first_date = stamp
+            if (not 0 <= y <= 6 or stamp.isoweekday() % 7 != y
+                    or slot - first_slot != len(cells)
+                    or (stamp - first_date).days != len(cells)):
+                raise ValueError("Non-contiguous contribution calendar")
             if stamp.day == 1 and x-last_month >= 3 and x < len(weeks):
                 months.append(f'<text x="{cx-8}" y="72">{MONTHS[stamp.month-1]}</text>')
                 last_month = x
