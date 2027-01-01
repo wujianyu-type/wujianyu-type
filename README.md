@@ -58,4 +58,3 @@
 ## More projects
 
 - **[电子同学录](https://github.com/wujianyu-type/alumni-book-v10)**　把同学资料和班级照片整理成可以翻看的纪念册。
-- **[雪峰 Agent](https://github.com/wujianyu-type/xuefeng-agent-shaanxi)**　用 AI 帮考生查询往年录取数据，整理院校和专业信息。
