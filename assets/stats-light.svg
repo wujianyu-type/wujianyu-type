@@ -38,27 +38,27 @@
 <path transform="translate(530 40) scale(1.2)" fill="#06689e" d="M0 -13Q1 -1 11 0Q1 1 0 13Q-1 1 -11 0Q-1 -1 0 -13"/>
 <path transform="translate(550 53) scale(0.7)" fill="#b01c70" d="M0 -13Q1 -1 11 0Q1 1 0 13Q-1 1 -11 0Q-1 -1 0 -13"/>
 <clipPath id="bar"><rect x="28" y="83" width="528" height="17" rx="8"/></clipPath>
-<rect x="28.00" y="83" width="129.72" height="17" fill="#009eac" clip-path="url(#bar)"/>
+<rect x="28.00" y="83" width="129.57" height="17" fill="#009eac" clip-path="url(#bar)"/>
 <circle cx="36" cy="140" r="7" fill="#009eac"/>
 <text x="54" y="147" text-anchor="start" font-size="21" font-weight="600" fill="#122957" class="">JavaScript</text>
 <text x="277" y="147" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">24.5%</text>
-<rect x="157.52" y="83" width="117.48" height="17" fill="#e45097" clip-path="url(#bar)"/>
+<rect x="157.37" y="83" width="117.34" height="17" fill="#e45097" clip-path="url(#bar)"/>
 <circle cx="311" cy="140" r="7" fill="#e45097"/>
 <text x="329" y="147" text-anchor="start" font-size="21" font-weight="600" fill="#122957" class="">HTML</text>
 <text x="552" y="147" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">22.2%</text>
-<rect x="274.80" y="83" width="109.26" height="17" fill="#287fda" clip-path="url(#bar)"/>
+<rect x="274.52" y="83" width="109.14" height="17" fill="#287fda" clip-path="url(#bar)"/>
 <circle cx="36" cy="184" r="7" fill="#287fda"/>
 <text x="54" y="191" text-anchor="start" font-size="21" font-weight="600" fill="#122957" class="">TypeScript</text>
-<text x="277" y="191" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">20.7%</text>
-<rect x="383.85" y="83" width="71.29" height="17" fill="#e9a52b" clip-path="url(#bar)"/>
+<text x="277" y="191" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">20.6%</text>
+<rect x="383.45" y="83" width="71.80" height="17" fill="#e9a52b" clip-path="url(#bar)"/>
 <circle cx="311" cy="184" r="7" fill="#e9a52b"/>
 <text x="329" y="191" text-anchor="start" font-size="21" font-weight="600" fill="#122957" class="">Python</text>
-<text x="552" y="191" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">13.5%</text>
-<rect x="454.94" y="83" width="53.31" height="17" fill="#8864ce" clip-path="url(#bar)"/>
+<text x="552" y="191" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">13.6%</text>
+<rect x="455.06" y="83" width="53.25" height="17" fill="#8864ce" clip-path="url(#bar)"/>
 <circle cx="36" cy="228" r="7" fill="#8864ce"/>
 <text x="54" y="235" text-anchor="start" font-size="21" font-weight="600" fill="#122957" class="">PHP</text>
-<text x="277" y="235" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">10.1%</text>
-<rect x="508.05" y="83" width="48.15" height="17" fill="#8da5c6" clip-path="url(#bar)"/>
+<text x="277" y="235" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">10.0%</text>
+<rect x="508.11" y="83" width="48.09" height="17" fill="#8da5c6" clip-path="url(#bar)"/>
 <circle cx="311" cy="228" r="7" fill="#8da5c6"/>
 <text x="329" y="235" text-anchor="start" font-size="21" font-weight="600" fill="#122957" class="">Other</text>
 <text x="552" y="235" text-anchor="end" font-size="22" font-weight="700" fill="#122957" class="num">9.1%</text>
